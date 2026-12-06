@@ -8,3 +8,6 @@ twitch.config.json
 node_modules/
 .npm-cache/
 artifacts/
+
+/build-diagnostic.binlog
+/build-diagnostic.log
